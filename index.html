@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebsiteBaksoKuningPakEko</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR START -->
+    <header>
+      <nav class="navbar-wrapper">
+        <div class="navbar">
+          <a href="#" class="logo-link">
+            <img src="Assets/logo.svg" alt="Logo Bakso Pak Eko" class="logo" />
+          </a>
+
+          <ul class="nav-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#paket">Paket</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#testi">Tentang Kami</a></li>
+          </ul>
+
+          <a href="#" class="btn-signup">Sign Up</a>
+
+          <button
+            class="nav-toggle"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            <span class="hamburger"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <!-- NAVBAR END -->
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">Kenikmatan Otentik di Setiap Suapan</h1>
+          <p class="hero-subtitle">
+            Rasakan perpaduan sempurna bakso kenyal gurih dan mie ayam rendang
+            yang kaya rasa, disiapkan dengan <br />resep turun temurun.
+          </p>
+          <div class="hero-buttons">
+            <a href="#" class="btn-primary hero-order">Pesan Sekarang</a>
+          </div>
+          <div class="hero-subimages">
+            <img src="Assets/Hero2.png" alt="Badge 1" class="subimage" />
+            <img src="Assets/Hero3.png" alt="Badge 2" class="subimage" />
+          </div>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero-image-wrapper">
+          <img src="Assets/Hero1.png" alt="Bakso Pak Eko" class="hero-img" />
+        </div>
+      </div>
+    </section>
+    <!-- HERO SECTION END -->
+
+    <!-- PAKET SECTION -->
+    <section id="paket" class="paket-section">
+      <div class="paket-container">
+        <h2 class="paket-title">Pilihan Paket</h2>
+
+        <div class="paket-horizontal-scroll">
+          <!-- Card 1 -->
+          <div class="paket-card">
+            <div class="paket-info">
+              <h3 class="paket-name">Paket Double Mercon</h3>
+              <div class="rating">
+                ★★★★☆ <span class="rating-value">4.5</span>
+              </div>
+              <ul class="paket-items">
+                <li>2 porsi Bakso Mercon</li>
+                <li>Es Teh Spesial x2</li>
+              </ul>
+              <div class="paket-footer">
+                <div class="paket-price">Total : Rp 25.000</div>
+                <a href="#" class="btn-order">Pesan Sekarang</a>
+              </div>
+            </div>
+            <div
+              class="paket-image-bg"
+              style="background-image: url('Assets/Paket1.png')"
+            ></div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="paket-card">
+            <div class="paket-info">
+              <h3 class="paket-name">Paket Rendang <br />Couple</h3>
+              <div class="rating">
+                ★★★★☆ <span class="rating-value">4.3</span>
+              </div>
+              <ul class="paket-items">
+                <li>2 porsi Mie Ayam Rendang</li>
+                <li>Es Teh x2</li>
+              </ul>
+              <div class="paket-footer">
+                <div class="paket-price">Total : Rp 30.000</div>
+                <a href="#" class="btn-order">Pesan Sekarang</a>
+              </div>
+            </div>
+            <div
+              class="paket-image-bg"
+              style="background-image: url('Assets/Paket2.png')"
+            ></div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="paket-card">
+            <div class="paket-info">
+              <h3 class="paket-name">Paket Mi Ayam Biasa</h3>
+              <div class="rating">
+                ★★★★☆ <span class="rating-value">4.3</span>
+              </div>
+              <ul class="paket-items">
+                <li>1 porsi Mie Ayam Rendang</li>
+                <li>Es Teh</li>
+              </ul>
+              <div class="paket-footer">
+                <div class="paket-price">Total : Rp 17.000</div>
+                <a href="#" class="btn-order">Pesan Sekarang</a>
+              </div>
+            </div>
+            <div
+              class="paket-image-bg"
+              style="background-image: url('Assets/Paket2.png')"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PAKET SECTION END -->
+
+    <!-- MENU SECTION -->
+
+    <section id="menu" class="menu-section">
+      <div class="menu-container">
+        <h2 class="menu-title">Menu Kami</h2>
+
+        <div class="menu-grid">
+          <!-- Card 1 -->
+          <div class="menu-card">
+            <div
+              class="menu-img"
+              style="background-image: url('Assets/Mercon.jpeg')"
+            ></div>
+            <div class="menu-info">
+              <h3 class="menu-name">Bakso Mercon</h3>
+              <div class="menu-meta">
+                <div class="stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9734;</span>
+                  <span class="star dim">&#9734;</span>
+                  <span class="rating-value">4.0</span>
+                </div>
+                <div class="menu-price">Rp 12.000</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="menu-card">
+            <div
+              class="menu-img"
+              style="background-image: url('Assets/Mi\ Ayam.jpeg')"
+            ></div>
+            <div class="menu-info">
+              <h3 class="menu-name">Mie Ayam Rendang</h3>
+              <div class="menu-meta">
+                <div class="stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9734;</span>
+                  <span class="star dim">&#9734;</span>
+                  <span class="rating-value">4.0</span>
+                </div>
+                <div class="menu-price">Rp 14.000</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="menu-card">
+            <div
+              class="menu-img"
+              style="background-image: url('Assets/Urat.png')"
+            ></div>
+            <div class="menu-info">
+              <h3 class="menu-name">Bakso Urat</h3>
+              <div class="menu-meta">
+                <div class="stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9734;</span>
+                  <span class="star dim">&#9734;</span>
+                  <span class="rating-value">4.0</span>
+                </div>
+                <div class="menu-price">Rp 12.000</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="menu-card">
+            <div
+              class="menu-img"
+              style="background-image: url('Assets/selimut.jpg')"
+            ></div>
+            <div class="menu-info">
+              <h3 class="menu-name">Bakso Selimut</h3>
+              <div class="menu-meta">
+                <div class="stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9734;</span>
+                  <span class="star dim">&#9734;</span>
+                  <span class="rating-value">4.0</span>
+                </div>
+                <div class="menu-price">Rp 12.000</div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="menu-card">
+            <div
+              class="menu-img"
+              style="background-image: url('Assets/beranak.jpg')"
+            ></div>
+            <div class="menu-info">
+              <h3 class="menu-name">Bakso Beranak</h3>
+              <div class="menu-meta">
+                <div class="stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9734;</span>
+                  <span class="star dim">&#9734;</span>
+                  <span class="rating-value">4.0</span>
+                </div>
+                <div class="menu-price">Rp 12.000</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="menu-card">
+            <div
+              class="menu-img"
+              style="background-image: url('Assets/kecil.jpeg')"
+            ></div>
+            <div class="menu-info">
+              <h3 class="menu-name">Bakso Kecil</h3>
+              <div class="menu-meta">
+                <div class="stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9734;</span>
+                  <span class="star dim">&#9734;</span>
+                  <span class="rating-value">4.0</span>
+                </div>
+                <div class="menu-price">Rp 12.000</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="menu-card">
+            <div
+              class="menu-img"
+              style="background-image: url('Assets/MiSo_kecil.jpg')"
+            ></div>
+            <div class="menu-info">
+              <h3 class="menu-name">MiSo Kecil</h3>
+              <div class="menu-meta">
+                <div class="stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9734;</span>
+                  <span class="star dim">&#9734;</span>
+                  <span class="rating-value">4.0</span>
+                </div>
+                <div class="menu-price">Rp 16.000</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="menu-card">
+            <div
+              class="menu-img"
+              style="background-image: url('Assets/MiSo_besar.jpeg')"
+            ></div>
+            <div class="menu-info">
+              <h3 class="menu-name">MiSo Besar</h3>
+              <div class="menu-meta">
+                <div class="stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9734;</span>
+                  <span class="star dim">&#9734;</span>
+                  <span class="rating-value">4.0</span>
+                </div>
+                <div class="menu-price">Rp 20.000</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU SECTION END -->
+
+    <!-- MENGAPA MEMILIH KAMI -->
+    <section id="mengapa" class="why-us">
+      <div class="why-container">
+        <div class="why-image">
+          <img src="Assets/mengapa.png" alt="Ilustrasi Mengapa Memilih Kami" />
+        </div>
+        <div class="why-text">
+          <h2 class="why-title">Mengapa Memilih Kami?</h2>
+          <p class="why-desc">
+            Di Bakso Kuning &amp; Mie Ayam Rendang Pak Eko, setiap hidangan
+            adalah perwujudan dedikasi pada rasa otentik. Kami menggunakan resep
+            turun temurun, bahan-bahan segar pilihan, dan proses memasak yang
+            teliti untuk menghadirkan pengalaman kuliner yang tak hanya lezat,
+            tapi juga tak terlupakan.
+          </p>
+
+          <div class="why-features">
+            <div class="feature">
+              <div class="icon-wrapper">
+                <img
+                  src="Assets/kualitas.png"
+                  alt="Kualitas"
+                  class="feature-icon"
+                />
+              </div>
+              <div class="feature-title">Kualitas Terbaik</div>
+            </div>
+
+            <div class="feature">
+              <div class="icon-wrapper">
+                <img
+                  src="Assets/do.png"
+                  alt="Delivery Order"
+                  class="feature-icon"
+                />
+              </div>
+              <div class="feature-title">Delivery Order</div>
+            </div>
+
+            <div class="feature">
+              <div class="icon-wrapper">
+                <img
+                  src="Assets/price.png"
+                  alt="Harga Terjangkau"
+                  class="feature-icon"
+                />
+              </div>
+              <div class="feature-title">Harga Terjangkau</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENGAPA MEMILIH KAMI END -->
+
+    <!-- GALERI SECTION -->
+    <section id="galeri" class="gallery-section">
+      <div class="gallery-container">
+        <div class="gallery-header">
+          <h2 class="gallery-title">Cuplikan Kelezatan Kami</h2>
+          <p class="gallery-subtitle">
+            Biarkan gambar berbicara! Nikmati visual menggoda dari hidangan
+            Bakso Kuning dan Mie Ayam Rendang spesial kami.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Kolom 1 -->
+          <div class="column">
+            <div
+              class="gallery-item tall"
+              style="background-image: url('Assets/galeri1.png')"
+            ></div>
+            <div
+              class="gallery-item medium"
+              style="
+                background: #d9d9d9 url('Assets/galeri4.png') 50% / cover
+                  no-repeat;
+              "
+            ></div>
+          </div>
+
+          <!-- Kolom 2 -->
+          <div class="column">
+            <div
+              class="gallery-item tall overlay-bg"
+              style="
+                background: #d9d9d9 url('Assets/galeri2.png') 50% / cover
+                  no-repeat;
+              "
+            ></div>
+            <div
+              class="gallery-item short"
+              style="background-image: url('Assets/galeri5.png')"
+            ></div>
+          </div>
+
+          <!-- Kolom 3 -->
+          <div class="column">
+            <div
+              class="gallery-item tall overlay-bg"
+              style="
+                background: #d9d9d9 url('Assets/galeri3.png') 50% / cover
+                  no-repeat;
+              "
+            ></div>
+            <div
+              class="gallery-item medium"
+              style="
+                background: #d9d9d9 url('Assets/galeri6.png') 50% / cover
+                  no-repeat;
+              "
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERI SECTION END-->
+
+    <!-- TESTIMONI -->
+    <section id="testi" class="testimonial-section">
+      <div class="testimonial-container">
+        <!-- Kiri -->
+        <div class="testimonial-text">
+          <h2 class="testimonial-title">Apa Kata Mereka Tentang Kami?</h2>
+          <p class="testimonial-subtitle">
+            Dengar langsung dari pelanggan setia kami tentang pengalaman mereka
+            menikmati Bakso Kuning dan Mie Ayam Rendang Pak Eko.
+          </p>
+        </div>
+
+        <!-- Kanan -->
+        <img
+          src="Assets/Testi.svg"
+          alt="Testimoni Pelanggan"
+          class="testimonial-svg"
+        />
+      </div>
+    </section>
+
+    <!-- TESTIMONI END -->
+
+    <!-- FAQ SECTION -->
+
+    <section id="faq" class="faq-section">
+  <div class="faq-container">
+    <h2 class="faq-title">Ada yang ingin Ditanyaakan?</h2>
+    <p class="faq-subtitle">
+      Temukan jawaban atas pertanyaan yang sering diajukan mengenai Bakso Kuning dan Mie Ayam Rendang Pak Eko.
+    <div class="faq-list">
+
+      <!-- FAQ 1 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Apa bedanya Bakso Kuning dengan bakso biasa?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Bakso Kuning kami dibuat dengan resep rahasia yang menghasilkan warna kuning alami dan tekstur yang lebih kenyal serta rasa yang lebih gurih khas.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Apakah Mie Ayam Rendang menggunakan daging rendang asli?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Tidak, Kami tidak menggunakan daging rendang, daging yang kami gunakan tetap daging ayam tetapi untuk bumbunya kami menggunakan bumbu rendang untuk menciptakan rasa mi ayam yang unik dan juga sedikit pedas</p>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Apakah Pak Eko menerima pesanan dalam jumlah besar/catering?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Ya, kami menerima pesanan dalam jumlah besar, baik itu untuk arisan, prasmanan, acara kantor, kumpulan, dan sebagainya</p>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Apakah ada pilihan pedas?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Untuk pilihan pedas tidak ada, karena pembeli bisa mengambil langsung sambal sesuai selera, tapi untuk pemesanan yang diantar pembeli dapat request sambanya seberapa banyak</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+     <!-- FAQ SECTION END -->
+
+     <!-- CTA Section -->
+
+    <section class="cta-section">
+      <div class="cta-container">
+        <!-- Kiri: Teks + Button -->
+        <div class="cta-text">
+          <h2 class="cta-title">Siap Memanjakan Lidah Anda?</h2>
+          <p class="cta-subtitle">
+            Jangan lewatkan kelezatan otentik Bakso Kuning dan Mie Ayam Rendang Pak Eko.
+            Rasa yang tak terlupakan menanti Anda!
+          </p>
+          <a href="#" class="btn-primary cta-order">Pesan Sekarang</a>
+        </div>
+
+        <!-- Kanan: Gambar -->
+        <div class="cta-image">
+          <img src="Assets/CTA.png" alt="Bakso dan Mie Ayam Rendang" />
+        </div>
+      </div>
+    </section>
+
+
+     <!-- CTA Section END -->
+
+     <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+
+        <!-- Kolom Kiri -->
+        <div class="footer-col footer-brand">
+          <img src="Assets/logo.svg" alt="Bakso Kuning & Mie Ayam Rendang Pak Eko" class="footer-logo" />
+          <p class="footer-desc">
+            Kenikmatan otentik dalam setiap suapan, disiapkan dengan resep turun temurun dan bahan-bahan pilihan.
+            Kami berkomitmen menyajikan hidangan lezat dan pengalaman bersantap yang tak terlupakan untuk Anda.
+          </p>
+          <div class="footer-social">
+            <a href="#"><img src="Assets/fb.svg" alt="Facebook" /></a>
+            <a href="#"><img src="Assets/ig.svg" alt="Instagram" /></a>
+            <a href="#"><img src="Assets/gugel.svg" alt="Google+" /></a>
+            <a href="#"><img src="Assets/x.svg" alt="Twitter" /></a>
+            <a href="#"><img src="Assets/linkedin.svg" alt="LinkedIn" /></a>
+          </div>
+        </div>
+
+        <!-- Kolom Tengah 1 -->
+        <div class="footer-col">
+          <h4 class="footer-title">Tentang Kami</h4>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#paket">Paket</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom Tengah 2 -->
+        <div class="footer-col">
+          <h4 class="footer-title">Bantuan</h4>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#">Cara Memesan</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+            <li><a href="#">Layanan Catering</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom Kanan -->
+        <div class="footer-col footer-contact">
+          <h4 class="footer-title">Contact</h4>
+          <p><img src="Assets/phone.svg" alt=""> +62 8783 - 7656 - 091</p>
+          <p><img src="Assets/@.svg" alt=""> baksokuningpakeko@gmail.com</p>
+        </div>
+      </div>
+
+      <!-- Garis Bawah -->
+      <div class="footer-bottom">
+        <p>© 2025 Macat Megatrons. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Legal</a>
+          <a href="#">Site Map</a>
+        </div>
+      </div>
+    </footer>
+
+      <!-- Footer END -->
+  </body>
+  <!-- JS -->
+    <script>
+
+  // Toggle hamburger menu
+  document.querySelector(".nav-toggle").addEventListener("click", function () {
+    const navLinks = document.querySelector(".nav-links");
+    navLinks.classList.toggle("active");
+
+    // animasi hamburger
+    this.classList.toggle("open");
+  });
+
+      const nav = document.querySelector(".navbar-wrapper");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 10) nav.classList.add("scrolled");
+        else nav.classList.remove("scrolled");
+      });
+
+      // Nomor WhatsApp
+      const waNumber = "62895381483421";
+
+      // Hero order button
+      document.querySelector(".hero-order")?.addEventListener("click", function (e) {
+        e.preventDefault();
+        const message = `Halo Bakso Pak Eko, saya ingin memesan.`;
+        const waLink = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+        window.open(waLink, "_blank");
+      });
+
+      // Paket order buttons
+      document.querySelectorAll(".btn-order").forEach(button => {
+        button.addEventListener("click", function (e) {
+          e.preventDefault();
+          const card = this.closest(".paket-card");
+          const paketName = card.querySelector(".paket-name").innerText.replace(/\s+/g, " ").trim();
+          const paketPrice = card.querySelector(".paket-price").innerText.trim();
+          const message = `Halo Bakso Pak Eko, saya ingin memesan *${paketName}* dengan ${paketPrice}.`;
+          const waLink = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+          window.open(waLink, "_blank");
+        });
+      });
+
+      // FAQ accordion
+      document.querySelectorAll(".faq-question").forEach(button => {
+    button.addEventListener("click", () => {
+      const faqItem = button.closest(".faq-item");
+      faqItem.classList.toggle("active");
+
+      // Tutup FAQ lain saat satu dibuka
+      document.querySelectorAll(".faq-item").forEach(item => {
+        if (item !== faqItem) {
+          item.classList.remove("active");
+        }
+      });
+    });
+  });
+    </script>
+  </body>
+</html>
